@@ -13,7 +13,7 @@ const IndexPage = () => {
     <div className="min-h-screen bg-background">
       {/* Hero Section */}
       <section className="relative saas-hero py-20 md:py-32 px-4 sm:px-6 lg:px-8 overflow-hidden">
-        <div className="absolute inset-0 bg-[url('/placeholder.svg')] opacity-5"></div>
+        <div className="absolute inset-0 bg-[url(import.meta.env.BASE_URL + 'placeholder.svg')] opacity-5"></div>
         <div className="absolute -top-24 -right-24 w-96 h-96 bg-primary/10 rounded-full blur-3xl"></div>
         <div className="absolute -bottom-24 -left-24 w-96 h-96 bg-primary/5 rounded-full blur-3xl"></div>
         
@@ -49,7 +49,7 @@ const IndexPage = () => {
             <div className="relative">
               <div className="relative z-10 rounded-2xl shadow-xl overflow-hidden border border-border/50 animate-scale-in hover-card">
                 <img
-                  src="/placeholder.svg"
+                  src={import.meta.env.BASE_URL + "placeholder.svg"}
                   alt="Interface dashboard"
                   className="w-full h-auto object-cover"
                 />
@@ -238,7 +238,7 @@ const IndexPage = () => {
         <div className="mt-16 pt-8 border-t border-border/20">
           <div className="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center">
             <div className="mb-6 md:mb-0">
-              <img src="/placeholder.svg" alt="Logo" className="h-10 w-auto" />
+              <img src={import.meta.env.BASE_URL + "placeholder.svg"} alt="Logo" className="h-10 w-auto" />
             </div>
             <p className="text-sm text-muted-foreground">
               © {new Date().getFullYear()} Property Manager. Tous droits réservés.
